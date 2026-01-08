@@ -1,0 +1,8 @@
+[package]
+name = "taptransit-serial-bridge"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serialport = "4.2.0"
+ctrlc = "3.4.5"
