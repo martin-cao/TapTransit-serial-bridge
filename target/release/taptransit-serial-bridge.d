@@ -1,1 +1,0 @@
-/Users/martincao/Developer/course-lab/rfid/lab/TapTransit/TapTransit-serial-bridge/target/release/taptransit-serial-bridge: /Users/martincao/Developer/course-lab/rfid/lab/TapTransit/TapTransit-serial-bridge/src/main.rs
